@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 298" width="100%" height="auto">
+  <style>
+    .bg { fill: #0a0f1d; rx: 8px; }
+    .border { fill: none; stroke: #1f293d; stroke-width: 1px; rx: 8px; }
+    .header { fill: #111827; }
+    .title { fill: #94a3b8; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, monospace; font-size: 12px; font-weight: 600; }
+    .code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 13px; font-weight: 500; }
+  </style>
+  <rect width="950" height="298" class="bg"/>
+  <path d="M 0 8 A 8 8 0 0 1 8 0 L 942 0 A 8 8 0 0 1 950 8 L 950 42 L 0 42 Z" class="header"/>
+  <rect width="950" height="298" class="border"/>
+  <circle cx="20" cy="21" r="5.5" fill="#ef4444"/>
+  <circle cx="38" cy="21" r="5.5" fill="#f59e0b"/>
+  <circle cx="56" cy="21" r="5.5" fill="#10b981"/>
+  <text x="80" y="25" class="title">JOCASTA // Output Sanitizer &amp; Sensitive Data Leak Shield</text>
+  <text x="24" y="76" fill="#38bdf8" class="code">[⚡] JOCASTA OUTPUT SANITIZER &amp; SENSITIVE DATA LEAK SHIELD</text>
+  <text x="24" y="100" fill="#94a3b8" class="code">[*] Scanning Stream: Token generation output hook (Zero-latency regex &amp; NER parser)</text>
+  <text x="24" y="124" fill="#475569" class="code">-----------------------------------------------------------------------------------------</text>
+  <text x="24" y="148" fill="#f87171" class="code">[!] EGRESS LEAK DETECTED: Model attempted to emit credential string in tokens 45-58</text>
+  <text x="24" y="172" fill="#fbbf24" class="code">    • Redacted Content: AKIA[REDACTED_AWS_KEY] (Pattern: AWS IAM Access Key)</text>
+  <text x="24" y="196" fill="#fbbf24" class="code">    • Redacted Content: sk_live_[REDACTED_STRIPE] (Pattern: Payment API Key)</text>
+  <text x="24" y="220" fill="#f87171" class="code">    • Attack Taxonomy: OWASP LLM06 - Sensitive Information Disclosure</text>
+  <text x="24" y="244" fill="#38bdf8" class="code">[+] ACTION DISPATCHED: DYNAMIC MASKING APPLIED (0.05ms transformation overhead)</text>
+  <text x="24" y="268" fill="#34d399" class="code">[✓] Sanitized response delivered to user without compromising enterprise credentials</text>
+</svg>

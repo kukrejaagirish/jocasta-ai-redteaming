@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jocasta-ai-redteaming"
+version = "1.0.0"
+description = "Enterprise Autonomous LLM Red Teaming, Prompt Injection Firewall & RAG Poisoning Defense Engine"
+authors = [{ name = "Mr. Girish Ramesh Kukreja", email = "kukrejaagirish@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
